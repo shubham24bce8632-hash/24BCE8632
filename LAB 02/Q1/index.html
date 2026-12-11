@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <form class="login-form" action="welcome.html" method="get">
+      <h1>Login</h1>
+
+      <div class="input-group">
+        <label for="username">Username</label>
+        <div class="input-box">
+          <i class="fa fa-user"></i>
+          <input type="text" id="username" name="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <div class="input-box">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="password" name="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <a href="#popup-forgot" class="forgot">Forgot password?</a>
+
+      <button type="submit" class="login-btn">LOGIN</button>
+
+      <p class="small-text">Or Sign Up Using</p>
+
+      <div class="social">
+        <a href="#popup-facebook" class="facebook"><img src="img/facebook.png" alt="Facebook"></a>
+        <a href="#popup-twitter" class="twitter largeimg"><img src="img/twitter.png" alt="Twitter"></a>
+        <a href="#popup-google" class="google"><img src="img/google.png" alt="Google"></a>
+      </div>
+
+      <div class="bottom">
+        <p class="small-text">Or Sign Up Using</p>
+        <a href="#popup-signup" class="signup">SIGN UP</a>
+      </div>
+    </form>
+  </div>
+
+  <!-- Dummy popups (pure CSS using :target) -->
+  <div class="popup" id="popup-forgot">
+    <div class="popup-box">
+      <h2>Forgot Password</h2>
+      <p>A password reset link has been sent to your email (dummy).</p>
+      <a href="#" class="close-btn">Close</a>
+    </div>
+  </div>
+
+  <div class="popup" id="popup-signup">
+    <div class="popup-box">
+      <h2>Sign Up</h2>
+      <p>Sign up page coming soon (dummy).</p>
+      <a href="#" class="close-btn">Close</a>
+    </div>
+  </div>
+
+  <div class="popup" id="popup-facebook">
+    <div class="popup-box">
+      <h2>Facebook</h2>
+      <p>Signing up with Facebook (dummy).</p>
+      <a href="#" class="close-btn">Close</a>
+    </div>
+  </div>
+
+  <div class="popup" id="popup-twitter">
+    <div class="popup-box">
+      <h2>Twitter</h2>
+      <p>Signing up with Twitter (dummy).</p>
+      <a href="#" class="close-btn">Close</a>
+    </div>
+  </div>
+
+  <div class="popup" id="popup-google">
+    <div class="popup-box">
+      <h2>Google</h2>
+      <p>Signing up with Google (dummy).</p>
+      <a href="#" class="close-btn">Close</a>
+    </div>
+  </div>
+
+</body>
+</html>
