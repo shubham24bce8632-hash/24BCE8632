@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4d3c5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.form-container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  padding: 35px 30px;
+  border: 6px solid #f2f2f2;
+}
+
+h2 {
+  text-align: center;
+  font-size: 20px;
+  color: #111111;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+/* Input wrapper with icon inside */
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+  width: 100%;
+}
+
+.input-group i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #444444;
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 10px 10px 36px;
+  border: 1px solid #cccccc;
+  font-size: 13px;
+  color: #333333;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #888888;
+}
+
+/* Side-by-side row for First and Last Name */
+.name-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Radio buttons */
+.radio-group {
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: #333333;
+}
+
+.radio-group label {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.radio-group input {
+  margin-right: 5px;
+}
+
+/* Country Dropdown */
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  color: #777777;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Checkboxes */
+.checkbox-group {
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: #333333;
+}
+
+.checkbox-group label {
+  cursor: pointer;
+}
+
+.checkbox-group input {
+  margin-right: 6px;
+}
+
+/* Submit Button */
+.btn-submit {
+  width: 100%;
+  padding: 11px;
+  margin-top: 8px;
+  background-color: #f2f2f2;
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #dcdcdc;
+}
+
+/* Responsive stacking on small screens */
+@media (max-width: 420px) {
+  .name-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

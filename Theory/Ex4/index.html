@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodingLab Responsive Sidebar</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <!-- External CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex p-3 gap-4">
+
+  <!-- Responsive Sidebar -->
+  <aside id="sidebar" class="sidebar d-flex flex-column justify-content-between p-3 rounded-3 shadow">
+    <div>
+      <!-- Brand Header (Click to toggle expand/collapse) -->
+      <div id="toggleSidebar" class="brand-header d-flex align-items-center gap-3 mb-4 px-1" title="Click to collapse/expand">
+        <div class="brand-logo d-flex align-items-center justify-content-center text-white">
+          cL
+        </div>
+        <span class="brand-name fs-5 fw-bold">CodingLab</span>
+      </div>
+
+      <!-- Main Menu Section -->
+      <div class="menu-label mb-2 px-2">
+        <span>Main Menu</span>
+        <div class="section-divider my-2"></div>
+      </div>
+      <ul class="nav flex-column gap-1 mb-3">
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-grid fs-5"></i>
+            <span class="link-text">Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-file-earmark-bar-graph fs-5"></i>
+            <span class="link-text">Overview</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-graph-up-arrow fs-5"></i>
+            <span class="link-text">Analytic</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- General Section -->
+      <div class="menu-label mb-2 px-2">
+        <span>General</span>
+        <div class="section-divider my-2"></div>
+      </div>
+      <ul class="nav flex-column gap-1 mb-3">
+        <li class="nav-item">
+          <a href="#" class="nav-link active">
+            <i class="bi bi-folder fs-5"></i>
+            <span class="link-text">Projects</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-people fs-5"></i>
+            <span class="link-text">Groups</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-flag fs-5"></i>
+            <span class="link-text">Reports</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Account Section -->
+      <div class="menu-label mb-2 px-2">
+        <span>Account</span>
+        <div class="section-divider my-2"></div>
+      </div>
+      <ul class="nav flex-column gap-1">
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-person-circle fs-5"></i>
+            <span class="link-text">Profile</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="bi bi-gear fs-5"></i>
+            <span class="link-text">Settings</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Bottom User Profile Card -->
+    <div class="profile-card d-flex align-items-center gap-3 mt-4">
+      <img src="https://pravatar.cc" alt="Eva Murphy" class="profile-img rounded-circle">
+      <div class="profile-info lh-sm">
+        <div class="profile-name fw-bold">Eva Murphy</div>
+        <small class="profile-role text-muted">Web Developer</small>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Sample Main Content Area -->
+  <main class="p-3">
+    <h4 class="fw-bold text-dark">Responsive Sidebar Demo</h4>
+    <p class="text-secondary">Click the <strong>CodingLab</strong> logo or resize your browser window below 768px to switch between expanded and icon-only states.</p>
+  </main>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://jsdelivr.net"></script>
+  <script>
+    const sidebar = document.getElementById('sidebar');
+    const toggleBtn = document.getElementById('toggleSidebar');
+    const navLinks = document.querySelectorAll('.sidebar .nav-link');
+
+    toggleBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('collapsed');
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        navLinks.forEach(item => item.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
